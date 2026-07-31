@@ -1,0 +1,21 @@
+{
+  "name": "theabundancereset",
+  "version": "1.0.0",
+  "description": "Rewire your money mindset in 21 days with The Abundance Reset",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static HTML'",
+    "lint": "npx htmlhint index.html"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.3.1"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "abundance",
+    "mindset",
+    "neural-rewire"
+  ],
+  "author": "",
+  "license": "ISC"
+}
